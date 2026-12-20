@@ -95,8 +95,7 @@ I'm a second-year **Artificial Intelligence & Data Science** student at Dr. D. Y
 <p align="center">
   <a href="https://github.com/nishantb01"><img src="https://img.shields.io/badge/GitHub-nishantb01-181717?style=for-the-badge&logo=github" /></a>
   <a href="mailto:nishantbhavar06@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <!-- Add your LinkedIn: -->
-  <!-- <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
+  <a href="https://www.linkedin.com/in/nishant-bhavar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,100:7aa2f7&height=100&section=footer" width="100%" />

@@ -25,7 +25,7 @@ I'm a second-year **Artificial Intelligence & Data Science** student at Dr. D. Y
 | Project | What it does | Stack |
 |---|---|---|
 | [**Costing Analytics Platform**](https://github.com/nishantb01/Costing-Analytics-Platform) | ETL pipeline that cleaned ~5,900 raw invoices into a star-schema SQL database. ML models for cost-anomaly detection (caught an injected 45% steel price spike) and 6-month forecasting (MAPE cut from 3.3% to 0.5% vs. baseline). Includes a FastAPI backend, React dashboard and a guarded text-to-SQL LLM agent, with 75 automated tests. | Python · SQL · scikit-learn · FastAPI · React · TypeScript |
-| [**DevTrack**](https://github.com/nishantb01/devtrack) | ✏️ *Add one line about what DevTrack does* | JavaScript |
+| [**DevTrack**](https://github.com/nishantb01/devtrack) |Full-stack MERN task and project tracker with team workspaces, role-based access (manager, lead, developer, intern), deadlines and a progress dashboard. | MongoDB, Express.js, React (Vite), Node.js, with Mongoose, JWT and bcrypt for authentication |
 | [**Cuberto Landing Recreation**](https://cuberto-landing.netlify.app/) | Interactive landing page with smooth scrolling, hover interactions and GSAP animations. | HTML · CSS · JavaScript · GSAP |
 | [**S4DS Club Website**](https://www.s4dsdit.in/) | Base layout and responsive structure for the official club website, built to scale with future features. | HTML · CSS · JavaScript |
 

@@ -1,9 +1,9 @@
-## Hi there 👋
+## Hi Their !! 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=180&section=header&text=Nishant%20Bhavar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=180&section=header&text=Nishant%20Bhavar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Data%20Science%20-%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+ML+systems+%26+web+apps;Turning+messy+data+into+insights;Leading+clubs+%26+hackathons;Currently+building+DevTrack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+ML+systems+and+web+apps;Turning+messy+data+into+insights;Leading+clubs+and+hackathons;Currently+building+DevTrack" alt="Typing SVG" />
 </p>
 
 <p align="center">

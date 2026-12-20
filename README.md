@@ -1,4 +1,4 @@
-## Hi Their !! 👋
+## Hi There !! 👋
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=180&section=header&text=Nishant%20Bhavar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Data%20Science%20-%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
